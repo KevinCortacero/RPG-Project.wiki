@@ -30,7 +30,7 @@ In Eclipse, right click in the Project Explorer view :
 
 Repository directory : `[Browse...] -> .....\game-project\git-repository`
 
-Click [Finish]
+Click `[Finish]`
 
 ***
 ### 5) FETCH THE PROJECT FROM GITHUB
@@ -47,11 +47,11 @@ Check "Store in Secure Store"
 Click [Next >]
 
 ONLY CHECK "master" BRANCH, NOT "Master" IF IT EXISTS !!  
-Click [Next >]
+Click `[Next >]`
 
 Directory : `[Browse...] -> .....\game-project\git-repository`  
 File Name : "Game-Project" (or another if you want)  
-Click [Next >]
+Click `[Next >]`
 
 ...  
 ...  
@@ -59,8 +59,6 @@ Wait the end of loading
 ...  
 ...  
 Check "Import existing Eclipse projects"  
-Click [Next >]
+Click `[Next >]`
 
-
-
-### 6) ENJOY AND CODE ALL THE NIGHT
+Click `[Finish]`
