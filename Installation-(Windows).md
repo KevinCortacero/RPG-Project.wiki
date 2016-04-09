@@ -16,7 +16,7 @@ Create an empty folder, for example
 Create another empty folder inside the first one 
 `.....\game-project\workspace`.
 
-Run Eclipse and choose this workspace. If Eclipse as already a default workspace 
+Run Eclipse and choose this workspace. If Eclipse as already a default workspace  
 `File -> Switch Workspace -> Other`
 
 ***
