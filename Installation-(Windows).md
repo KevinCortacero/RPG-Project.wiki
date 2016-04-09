@@ -10,10 +10,10 @@
 ***
 ### 3) CREATE A NEW WORKSPACE
 
-Create an empty folder, for example  
+Create an empty folder, for example :  
 `C:\Users\Twarz\Documents\projects\game-project`.
 
-Create another empty folder inside the first one 
+Create another empty folder inside the first one  
 `.....\game-project\workspace`.
 
 Run Eclipse and choose this workspace. If Eclipse as already a default workspace  
