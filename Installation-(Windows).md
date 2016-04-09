@@ -42,9 +42,9 @@ In Eclipse, right click in the Project Explorer view :
 
 URL : `https://github.com/Twarz/RPG-Project.git`  
 User : your GitHub user name  
-Password : yout GitHub password  
+Password : your GitHub password  
 Check "Store in Secure Store"  
-Click [Next >]
+Click `[Next >]`
 
 ONLY CHECK "master" BRANCH, NOT "Master" IF IT EXISTS !!  
 Click `[Next >]`
