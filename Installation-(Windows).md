@@ -19,6 +19,18 @@ Run Eclipse and choose this workspace. If Eclipse as already a default workspace
 ***
 ### 4) CREATE A NEW GIT REPOSITORY
 
-Create another empty folder next to the workspace `.....\game-project\git-repository
+Create another empty folder next to the workspace `.....\game-project\git-repository`
+
+In Eclipse, right click in the Project Explorer view `New -> Other -> Git -> Git Repository -> [Next >]`
+
+Repository directory : `[Browse...] -> .....\game-project\git-repository`
+
+Click [Finish]
+
+***
 ### 5) FETCH THE PROJECT FROM GITHUB
+
+In Eclipse, right click in the Project Explorer view `Import -> Git -> Projects from Git -> [Next >]`
+
+
 ### 6) ENJOY AND CODE ALL THE NIGHT
