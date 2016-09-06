@@ -2,8 +2,7 @@
 ***
 ### 1) INSTALL ECLIPSE JAVA DEVELOPPERS
 
-Download link : [Eclipse](https://eclipse.org/downloads/)
-<a href="http://example.com" target="_blank">http://example.com</a>
+Download link : <a href="https://eclipse.org/downloads/" target="_blank">Eclipse</a>
 
 ***
 ### 2) CHECK YOUR JAVA VERSION
