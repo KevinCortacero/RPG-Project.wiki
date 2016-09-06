@@ -15,7 +15,7 @@ If you can't run Eclipse Software, you may need to update your Java Version.
 
 Download link (Open it in new page) : <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html" target="_blank">Java</a>
 
-Click on the download button, under "JDK". Then, check the "Accept License Agreement" and clic on the link corresponding to your Operating System.
+Click on the download button, under "JDK". Then, check the "Accept License Agreement" (choose the newer version) and click on the link corresponding to your Operating System.
 
 Run the binary file.
 
